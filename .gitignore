@@ -1,0 +1,11 @@
+node_modules/
+.env
+database.sqlite
+*.log
+logs/
+.vscode/
+.idea/
+.DS_Store
+ecosystem.config.js
+pm2-manager.bat
+run.bat
